@@ -58,13 +58,13 @@ _Turn the Dome to Tool-panel3_
 * nono
 _shake Dome left-right-left_
 
-*yea
+* yea
 _make a full fast turn_
 
-*dance
+* dance
 _make a couple of Dance Moves with the Dome_
 
-*center
+* center
 _put the Dome to Center Position_
 
 
