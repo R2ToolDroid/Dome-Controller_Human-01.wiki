@@ -1,6 +1,12 @@
 Welcome to the Dome-Controller_Human-01 wiki!
 
 The Controller works fine with following Serial Command. You can send this direct to Main Serial or Soft Serial input PIN and also via Arduino Serial Monitor at 9600 Baud.
+ 
+For that you can use as example the Marcduino R2Touch App with a custom command.
+
+It can also use as a Standalone Solution with one Triggerswitch attached to Status PIN.
+Every Trigger Signal will response with a Flash from the top LED and shift up the Mode from 0 to 2 and again. 
+
 
 * debug on
 * debug off
