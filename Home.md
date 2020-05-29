@@ -18,7 +18,7 @@ _Print the fimware Info an all Commands to Serial_
 * find
 _Check the Rotation Time and will be enable the Position by Time Function_
 
- *mode0
+ * mode0
 _Random Move the Dome_
 
 * mode1
