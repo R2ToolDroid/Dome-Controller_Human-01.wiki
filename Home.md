@@ -45,3 +45,27 @@ _Turn the Dome to Panel 1_
 
 * p4
  _Turn the Dome to Panel 4_
+
+* tool1
+_Turn the Dome to Tool-panel1_
+
+* tool2
+_Turn the Dome to Tool-panel2_
+
+* tool3
+_Turn the Dome to Tool-panel3_
+
+* nono
+_shake Dome left-right-left_
+
+*yea
+_make a full fast turn_
+
+*dance
+_make a couple of Dance Moves with the Dome_
+
+*center
+_put the Dome to Center Position_
+
+
+
