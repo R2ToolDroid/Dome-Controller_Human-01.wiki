@@ -32,16 +32,16 @@ _the Dome_
 _For Service_
 
 * usb
-_Turn the Dome to Panel 1 _
+ _Turn the Dome to Panel 1 _
 
 * p1
-_Turn the Dome to Panel 1 _
+ _Turn the Dome to Panel 1 _
 
 * p2
-_Turn the Dome to Panel 2 _
+ _Turn the Dome to Panel 2 _
 
 * p3
-_Turn the Dome to Panel 3 _
+ _Turn the Dome to Panel 3 _
 
 * p4
-_Turn the Dome to Panel 4 _
+ _Turn the Dome to Panel 4 _
