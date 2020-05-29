@@ -4,33 +4,33 @@ The Controller works fine with following Serial Command. You can send this direc
 
 * debug on
 * debug off
-Enable the debug Information
+_Enable/disable the debug Information_
 
 * stop
-Will reset system and stop all animations
+_Will reset system and stop all animations_
 
 * hi-r2
-Do a small test
+_Do a small test_
 
 *vers
-Print the fimware Info an all Commands to Serial
+_Print the fimware Info an all Commands to Serial_
 
 *find
-Check the Rotation Time and will be enable the Position by Time Function
+_Check the Rotation Time and will be enable the Position by Time Function_
 
 *mode0
-Random Move the Dome
+_Random Move the Dome_
 
 *mode1
-Move the Dome by RC signal to RC IN PIN
+_Move the Dome by RC signal to RC IN PIN_
 
 *mode2
-Human detect Mode. Check if a Human goes near to Sensor and will lock an following the Human move with
-the Dome
+_Human detect Mode. Check if a Human goes near to Sensor and will lock an following the Human move with_
+_the Dome_
 
 *mode3
-For Service
+_For Service_
 
 *usb
-Turn the Dome to Panel 1 
+_Turn the Dome to Panel 1 _
 
