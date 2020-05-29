@@ -31,17 +31,17 @@ _the Dome_
 * mode3
 _For Service_
 
-* usb
- _Turn the Dome to Panel 1 _
+* usb 
+_Turn the Dome to Panel 1_
 
 * p1
- _Turn the Dome to Panel 1 _
+ _Turn the Dome to Panel 1_
 
 * p2
- _Turn the Dome to Panel 2 _
+ _Turn the Dome to Panel 2_
 
 * p3
- _Turn the Dome to Panel 3 _
+ _Turn the Dome to Panel 3_
 
 * p4
- _Turn the Dome to Panel 4 _
+ _Turn the Dome to Panel 4_
