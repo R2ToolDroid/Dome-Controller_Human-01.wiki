@@ -12,25 +12,25 @@ _Will reset system and stop all animations_
 * hi-r2
 _Do a small test_
 
-*vers
+* vers
 _Print the fimware Info an all Commands to Serial_
 
-*find
+* find
 _Check the Rotation Time and will be enable the Position by Time Function_
 
-*mode0
+ *mode0
 _Random Move the Dome_
 
-*mode1
+* mode1
 _Move the Dome by RC signal to RC IN PIN_
 
-*mode2
+* mode2
 _Human detect Mode. Check if a Human goes near to Sensor and will lock an following the Human move with_
 _the Dome_
 
-*mode3
+* mode3
 _For Service_
 
-*usb
+* usb
 _Turn the Dome to Panel 1 _
 
